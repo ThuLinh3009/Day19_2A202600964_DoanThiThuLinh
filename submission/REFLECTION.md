@@ -2,7 +2,6 @@
 
 **Tên:** Đoàn Thị Thu Linh
 **Mã học viên:** 2A202600964
-**Cohort:** A20-K1
 **Path đã chạy:** lite
 
 ---
